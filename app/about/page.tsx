@@ -60,6 +60,12 @@ export default function AboutPage() {
         <div className="mt-8">
           <SkillsGrid groups={skillGroups} />
         </div>
+        <Reveal className="mt-4 rounded-2xl border border-border bg-card p-5 sm:p-6">
+          <h3 className="text-sm font-semibold tracking-tight">Current learning focus</h3>
+          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+            C# and ASP.NET Core (.NET 10) for building and testing REST APIs.
+          </p>
+        </Reveal>
       </div>
 
       {/* Academic qualifications */}

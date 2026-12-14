@@ -5,8 +5,8 @@ export interface SkillGroup {
 }
 
 // Core skills confirmed by the portfolio owner.
-export const coreLanguages = ['PHP', 'JavaScript', 'Python', 'Dart', 'HTML', 'CSS']
-export const coreStack = ['PHP', 'JavaScript', 'Vue.js', 'Python', 'Dart', 'MySQL', 'HTML', 'CSS']
+export const coreLanguages = ['PHP', 'JavaScript', 'Python', 'Dart', 'HTML', 'CSS','C']
+export const coreStack = ['PHP', 'JavaScript', 'Vue.js', 'Python', 'Dart', 'MySQL', 'HTML', 'CSS', 'C']
 
 export const skillGroups: SkillGroup[] = [
   { category: 'Programming languages', emphasis: true, items: coreLanguages },
